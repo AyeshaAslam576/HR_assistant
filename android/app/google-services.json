@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "431476965054",
+    "project_id": "hr-assistant-e8c7b",
+    "storage_bucket": "hr-assistant-e8c7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:431476965054:android:a8aa56d600f55998f128ef",
+        "android_client_info": {
+          "package_name": "com.example.hr_helper"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "431476965054-pc8n9tempvo9bnoopskhtnmd372d37l6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.hr_helper",
+            "certificate_hash": "627c649b80a2261ae160be3f71aef2126fffb7af"
+          }
+        },
+        {
+          "client_id": "431476965054-lcrud1aj8ue9uak3g9813cocbb94gn3s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3x6GxArTL3LGpkfqCTpu5r8Yza8O8zts"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "431476965054-lcrud1aj8ue9uak3g9813cocbb94gn3s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
